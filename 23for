@@ -1,0 +1,9 @@
+n=int(input())
+s=True
+for oszto in range(2,n//2+1):
+    if n%oszto==0:
+        s=False
+if s ==True:
+    print("prim")
+else:
+    print("nem prim")
